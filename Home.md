@@ -9,3 +9,5 @@ manual: https://github.com/ponyatov/o/wiki/
 
 * [[Object Graph]]
   * [[Frame]]
+
+![](frame.png)
