@@ -1,0 +1,10 @@
+digraph {
+    rankdir=LR
+    Frame -> Primitive -> Number -> Integer -> Hex ; Integer -> Bin
+    Primitive -> Symbol; Primitive -> String
+    Frame -> Container -> Vector ; Container -> Stack ; Container -> Dict ; Container -> Queue
+    Frame -> Active -> VM ; Active -> Cmd ;
+    Frame -> IO -> File; IO -> Dir
+    Active -> Seq; Vector -> Seq
+    { rank=same; Cmd; Seq; }
+}
